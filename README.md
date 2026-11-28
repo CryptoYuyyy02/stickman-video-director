@@ -16,6 +16,7 @@ An agent skill for making stickman story videos with Muse — scene-by-scene gen
 
 - 《伊卡洛斯：第一个不听爸爸话的人》（2026-11-27，demo/icarus-b8.mp4）：59 秒横版，B8 希腊神话题材 + 暖金画风，6 场分场真动态生成 → 中文配音（Aria，112 速）→ 逐段字幕对齐 → ffmpeg 拼接。老爸造蜡翅膀、叮嘱别飞太高、儿子羽落下坠、落海被捞起，金句收尾。
 - 《电梯总停在没人的楼层》58 秒横版故事片：深夜写字楼的电梯每晚自停在封了 6 年的 7 楼，恐怖开局，温暖收尾。6 场分场生成 → 中文配音 → 代码合成背景音乐（悬疑转温暖）→ ffmpeg 拼接、字幕、响度归一。
+- 《潘多拉魔盒 / Pandora's Box》（demo/pandora-b8.mp4）：B8 希腊神话题材实测成片，见 `demo/pandora-b8.mp4`。
 
 ## 核心方法
 
@@ -46,6 +47,7 @@ An agent skill for making stickman story videos with Muse — scene-by-scene gen
 - `references/` — A7 提示词契约与验收、A8 生产指南、B7/B8 规格与质量门、风格目录、分镜模板、爆款 5 拍与生存系列提示词等参考文档
 - `references/a7-kitchen-ref.jpg` — A7 橡皮管风定身份参考图
 - `demo/icarus-b8.mp4` — B8 题材实测成片《伊卡洛斯》（59 秒）
+- `demo/pandora-b8.mp4` — B8 题材实测成片《潘多拉魔盒 / Pandora's Box》
 
 ## 来源与许可
 
